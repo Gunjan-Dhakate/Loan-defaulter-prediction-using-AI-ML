@@ -1,0 +1,42 @@
+{
+  "rows": 2000,
+  "default_rate": 0.3235,
+  "best_model": "Logistic Regression",
+  "best_metrics": {
+    "accuracy": 0.6775,
+    "precision": 0.5,
+    "recall": 0.7597,
+    "f1": 0.6031,
+    "roc_auc": 0.77
+  },
+  "comparison": {
+    "Logistic Regression": {
+      "accuracy": 0.6775,
+      "precision": 0.5,
+      "recall": 0.7597,
+      "f1": 0.6031,
+      "roc_auc": 0.77
+    },
+    "Random Forest": {
+      "accuracy": 0.73,
+      "precision": 0.6721,
+      "recall": 0.3178,
+      "f1": 0.4316,
+      "roc_auc": 0.7343
+    },
+    "AdaBoost": {
+      "accuracy": 0.705,
+      "precision": 0.5632,
+      "recall": 0.3798,
+      "f1": 0.4537,
+      "roc_auc": 0.7326
+    },
+    "Gradient Boosting": {
+      "accuracy": 0.725,
+      "precision": 0.6067,
+      "recall": 0.4186,
+      "f1": 0.4954,
+      "roc_auc": 0.7321
+    }
+  }
+}
